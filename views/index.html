@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<meta name="author" content="amirxan-askiarov" />
+  <meta name="description" content="A sign-up form for Zentro.com" />
+	<link href="/reset.css" rel="stylesheet" type="text/css" />
+	<link href="/style.css" rel="stylesheet" type="text/css" />
+	<link href="/zentro-logo.jpeg" rel="icon" type="image/jpg" />
+	<title>Zentro - Sign-up</title>
+</head>
+<body>
+  <header>
+    <h1>Start your journey with Zentro.com!</h1>
+  </header>
+  <main>
+    <div class="main__box__empty"></div>
+    <div class="main__box__formContainer">
+      <form class="form" method="POST" action="/sign-up">
+        <div class="field">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" maxlength="50" required />
+        </div>
+        <div class="field">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="example.gmail@com" required />
+        </div>
+        <div class="field">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" minlength="8" maxlength="20" required />
+        </div>
+        <div class="field">
+            <label for="password-confirmation">Confirm password</label>
+            <input type="password" id="password-confirmation" name="password-confirmation" minlength="8" maxlength="20" required />
+        </div>
+        <div class="optionsBox">
+          <button type="submit">Create account</button>
+          <div class="loginBox">
+            <p>Already have an account? <a href="">Log in</a></p>
+          </div>
+        </div>
+      </form>
+    </div>
+    <div class="main__box__empty"></div>
+  </main>
+  <footer class="footer">
+    <ul class="footer__navLinks">
+        <li><a href="" class="footer__link">Terms of Service</a></li>
+        <li><a href="" class="footer__link">Privacy Policy</a></li>
+        <li><a href="" class="footer__link">FAQ</a></li>
+        <li><a href="" class="footer__link">Contact</a></li>
+    </ul>
+      <div class="footer__box__copyrightContainer">
+        <p class="footer__copyright">
+        </p>
+      </div>
+  </footer>
+  <div id="popupBackground" class="popupBackground hidden">
+    <div id="popupContainer">
+      <h id="popupHeading"></h>
+      <p id="popupMessage"></p>
+      <button id="closePopup">OK</button>
+    </div>
+  </div>
+	<script src="/script.js" defer></script>
+</body>
+</html>
